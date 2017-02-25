@@ -1,2 +1,2 @@
-1. Download and install Unreal Engine 4.14.3.
-2. Download Visual Studio 2015. Visual Studio 2015 (VS2015) doesn't install C++ tooling support by default. When installing VS2015, choose Custom installation and then choose the C++ components that you'll need for your workflow. If you've already installed Visual Studio 2015, choose File > New > Project > C++ to install C++. https://docs.unrealengine.com/latest/INT/Programming/Development/VisualStudioSetup/
+1. **Download and install Unreal Engine 4.14.3.**
+2. **Download Visual Studio 2015.** Visual Studio 2015 (VS2015) doesn't install C++ tooling support by default. When installing VS2015, choose Custom installation and then choose the C++ components that you'll need for your workflow. If you've already installed Visual Studio 2015, choose File > New > Project > C++ to install C++. https://docs.unrealengine.com/latest/INT/Programming/Development/VisualStudioSetup/
